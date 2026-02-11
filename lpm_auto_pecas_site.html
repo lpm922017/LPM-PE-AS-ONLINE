@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LPM Auto Peças</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+    body { background:#0f0f0f; color:#fff; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:20px 8%; background:#111; border-bottom:2px solid #ff3c00; }
+    header h1 { color:#ff3c00; }
+    nav a { margin-left:20px; text-decoration:none; color:#fff; font-weight:500; transition:0.3s; }
+    nav a:hover { color:#ff3c00; }
+    .whatsapp-btn { background:#25D366; padding:10px 18px; border-radius:30px; color:#000; font-weight:600; }
+
+    .hero { height:85vh; background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c') center/cover; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:20px; }
+    .hero h2 { font-size:48px; margin-bottom:20px; }
+    .hero span { color:#ff3c00; }
+    .btn { background:#ff3c00; padding:14px 30px; border:none; border-radius:30px; color:#fff; font-size:16px; cursor:pointer; transition:0.3s; text-decoration:none; }
+    .btn:hover { background:#ff5e2e; }
+
+    .section { padding:70px 8%; }
+    .section h3 { text-align:center; font-size:32px; margin-bottom:40px; }
+
+    .products { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:30px; }
+    .card { background:#1a1a1a; padding:20px; border-radius:15px; text-align:center; border:1px solid #222; transition:0.3s; }
+    .card:hover { transform:translateY(-8px); border-color:#ff3c00; }
+    .card img { width:100%; height:180px; object-fit:cover; border-radius:10px; }
+    .price { color:#ff3c00; font-size:20px; font-weight:700; margin:10px 0; }
+
+    .categories { display:flex; justify-content:center; flex-wrap:wrap; gap:15px; }
+    .category { background:#1a1a1a; padding:15px 25px; border-radius:30px; border:1px solid #333; cursor:pointer; transition:0.3s; }
+    .category:hover { background:#ff3c00; }
+
+    footer { background:#111; padding:40px 8%; text-align:center; border-top:2px solid #ff3c00; }
+    footer p { margin:10px 0; }
+
+    @media(max-width:768px){
+      .hero h2 { font-size:32px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>LPM Auto Peças</h1>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#produtos">Loja</a>
+    <a href="#categorias">Categorias</a>
+    <a href="#contato">Contato</a>
+    <a href="https://wa.me/5562981585338" class="whatsapp-btn">WhatsApp</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Peças <span>Novas e Usadas</span> com Garantia</h2>
+  <a href="#produtos" class="btn">Ver Produtos</a>
+</section>
+
+<section class="section" id="produtos">
+  <h3>Produtos em Destaque</h3>
+  <div class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505" alt="Turbo">
+      <h4>Turbina</h4>
+      <div class="price">R$ 499,90</div>
+      <a href="https://wa.me/5562981585338" class="btn">Comprar</a>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1605559424843-9e4c228b6f0b" alt="Roda">
+      <h4>Roda Esportiva</h4>
+      <div class="price">R$ 1.199,90</div>
+      <a href="https://wa.me/5562981585338" class="btn">Comprar</a>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a" alt="Amortecedor">
+      <h4>Amortecedor</h4>
+      <div class="price">R$ 199,90</div>
+      <a href="https://wa.me/5562981585338" class="btn">Comprar</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="categorias">
+  <h3>Categorias</h3>
+  <div class="categories">
+    <div class="category">Motor</div>
+    <div class="category">Suspensão</div>
+    <div class="category">Freios</div>
+    <div class="category">Elétrica</div>
+    <div class="category">Importadas</div>
+  </div>
+</section>
+
+<footer id="contato">
+  <h3>Contato</h3>
+  <p>📞 (62) 98158-5338</p>
+  <p>📧 lpm922017@gmail.com</p>
+  <p>📷 Instagram: @lucaslpm92</p>
+  <p>Enviamos para todo Brasil 🇧🇷</p>
+  <p>© 2026 LPM Auto Peças - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
